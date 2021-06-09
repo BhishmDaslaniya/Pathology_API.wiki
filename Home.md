@@ -5,5 +5,5 @@ The above repository forked from here: https://github.com/jayskhatri/digi-report
 
 Demo Video Link(Full Integrated Project): https://youtu.be/xwRK80zg0Nw
 
-Team: Bhishm Daslaniya, Jay Khatri, Isha Khimsurya
+Team: Bhishm Daslaniya, Jay Khatri, Isha Khimsurya <br>
 Mentor: Prof. Mrugendra Rahevar(CSPIT, CHARUSAT University)
